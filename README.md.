@@ -1,0 +1,63 @@
+# Projeto de Redes – Cisco Packet Tracer
+
+## Sobre o projeto
+Este projeto acadêmico tem como objetivo desenvolver e simular uma infraestrutura de rede de computadores utilizando o Cisco Packet Tracer, aplicando conceitos de segmentação de rede, configuração de VLANs, comunicação entre dispositivos e segurança básica.
+
+A proposta é simular a estrutura de rede de uma empresa, organizando os computadores em diferentes setores para melhorar a organização, o gerenciamento e a comunicação da rede.
+
+## Objetivos
+- Criar uma topologia de rede empresarial.
+- Configurar VLANs para separar os setores.
+- Configurar switches e roteador.
+- Utilizar comunicação entre VLANs.
+- Configurar endereçamento IP e gateways.
+- Testar a conectividade entre os dispositivos.
+- Identificar e solucionar problemas de comunicação.
+
+## Equipamentos utilizados
+- 1 roteador Cisco 2911
+- 2 switches Cisco 2960-24TT
+- 16 computadores
+- Cabos de rede
+- Cisco Packet Tracer
+
+## Organização das VLANs
+
+| VLAN | Setor |
+|------|-------|
+| 10 | Administração |
+| 20 | Financeiro |
+| 30 | Atendimento |
+| 40 | TI |
+
+## Tecnologias e configurações
+- VLAN (Virtual Local Area Network)
+- Trunk
+- Access ports
+- Router-on-a-Stick
+- Endereçamento IPv4
+- Gateway padrão
+- Testes de conectividade com Ping
+
+## Etapas do projeto
+1. Montagem da topologia de rede.
+2. Conexão dos dispositivos.
+3. Criação e configuração das VLANs.
+4. Configuração das portas dos switches.
+5. Configuração das conexões trunk.
+6. Configuração do roteador para comunicação entre VLANs.
+7. Configuração dos endereços IP dos computadores.
+8. Testes de conectividade.
+9. Identificação e resolução de problemas.
+
+## Testes realizados
+Os testes de conectividade são utilizados para verificar a comunicação entre os dispositivos da rede, incluindo a comunicação dentro da mesma VLAN e entre VLANs diferentes.
+
+O comando `ping` é utilizado para verificar se os dispositivos conseguem alcançar seus respectivos destinos.
+
+## Conclusão
+O projeto permite colocar em prática conceitos fundamentais de redes de computadores, proporcionando uma melhor compreensão da configuração de dispositivos Cisco, segmentação de redes e comunicação entre diferentes setores de uma organização.
+
+---
+
+Projeto desenvolvido para fins acadêmicos utilizando Cisco Packet Tracer.
